@@ -1,8 +1,6 @@
 name: sync-and-build
 
 on:
-  schedule:
-    - cron: "23 */6 * * *"
   workflow_dispatch:
     inputs:
       force:
